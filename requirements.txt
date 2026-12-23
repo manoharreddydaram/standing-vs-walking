@@ -1,0 +1,8 @@
+torch
+torchvision
+timm
+ultralytics
+lap
+opencv-python
+scikit-learn
+matplotlib
